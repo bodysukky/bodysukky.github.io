@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Скеля — скеледром у Києві</title>
+  <meta name="description" content="Скеледром Скеля: болдеринг і трасовий зал, тренування для дітей і дорослих, абонементи та перше заняття з інструктором.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo"><span class="logo__mark">▲</span>СКЕЛЯ</a>
+      <nav class="nav" id="nav">
+        <a href="#zones">Зали</a>
+        <a href="#schedule">Розклад</a>
+        <a href="#prices">Ціни</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#signup" class="btn btn--small">Перше заняття</a>
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__holds" aria-hidden="true">
+        <i style="--x:3%;--y:8%;--s:46px;--c:var(--lime)"></i>
+        <i style="--x:18%;--y:70%;--s:30px;--c:var(--pink)"></i>
+        <i style="--x:84%;--y:16%;--s:38px;--c:var(--blue)"></i>
+        <i style="--x:92%;--y:62%;--s:54px;--c:var(--lime)"></i>
+        <i style="--x:72%;--y:84%;--s:26px;--c:var(--orange)"></i>
+        <i style="--x:40%;--y:10%;--s:22px;--c:var(--orange)"></i>
+        <i style="--x:70%;--y:32%;--s:18px;--c:var(--pink)"></i>
+      </div>
+      <div class="container hero__inner">
+        <p class="pill"><span class="dot"></span>Відкрито зараз · до 23:00</p>
+        <h1>Лізь<br><span class="outline">вище</span> ніж<br>учора</h1>
+        <p class="hero__lead">1 400 м² стін, 300+ трас щомісяця, тренери з досвідом змагань. Перше заняття з інструктором — безкоштовно.</p>
+        <div class="hero__actions">
+          <a href="#signup" class="btn">Записатись безкоштовно</a>
+          <a href="#prices" class="btn btn--ghost">Ціни →</a>
+        </div>
+      </div>
+      <div class="container stats">
+        <div><b data-count="1400">0</b><span>м² скелелазних стін</span></div>
+        <div><b data-count="320">0</b><span>трас у ротації</span></div>
+        <div><b data-count="16">0</b><span>метрів — найвища стіна</span></div>
+        <div><b data-count="12">0</b><span>тренерів</span></div>
+      </div>
+    </section>
+
+    <section class="section zones" id="zones">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Три зали — <span class="hl">один</span> абонемент</h2>
+          <p>Оновлюємо траси щотижня, тож нудно не буде навіть через рік.</p>
+        </div>
+        <div class="zones__grid">
+          <article class="zone reveal" style="--c:var(--lime)">
+            <span class="zone__num">01</span>
+            <h3>Болдеринг</h3>
+            <p>Невисокі стіни до 4.5 м без мотузки, товсті мати. Ідеально для старту й сили.</p>
+            <ul><li>4.5 м</li><li>180 трас</li><li>Від 4 років</li></ul>
+          </article>
+          <article class="zone reveal" style="--c:var(--pink)">
+            <span class="zone__num">02</span>
+            <h3>Трасовий зал</h3>
+            <p>Стіни до 16 м з нижньою та верхньою страховкою. Автостраховки для новачків.</p>
+            <ul><li>16 м</li><li>110 трас</li><li>Автострах</li></ul>
+          </article>
+          <article class="zone reveal" style="--c:var(--blue)">
+            <span class="zone__num">03</span>
+            <h3>Фітнес-зона</h3>
+            <p>Кемпусборд, мунборд, тренажери та зона розтяжки для відновлення.</p>
+            <ul><li>Мунборд</li><li>Кемпус</li><li>Йога</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section schedule" id="schedule">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Розклад групових тренувань</h2>
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter is-active" data-filter="all">Усі</button>
+          <button class="filter" data-filter="kids">Діти</button>
+          <button class="filter" data-filter="beginner">Новачки</button>
+          <button class="filter" data-filter="pro">Досвідчені</button>
+        </div>
+        <div class="schedule__list" id="scheduleList">
+          <div class="row" data-type="beginner"><span class="row__day">Пн</span><span class="row__time">19:00</span><span class="row__name">Болдеринг для новачків</span><span class="tag tag--beginner">Новачки</span><span class="row__coach">Ірина</span></div>
+          <div class="row" data-type="kids"><span class="row__day">Вт</span><span class="row__time">16:30</span><span class="row__name">Дитяча секція 7–12</span><span class="tag tag--kids">Діти</span><span class="row__coach">Максим</span></div>
+          <div class="row" data-type="pro"><span class="row__day">Вт</span><span class="row__time">20:00</span><span class="row__name">Силова на мунборді</span><span class="tag tag--pro">Досвідчені</span><span class="row__coach">Дмитро</span></div>
+          <div class="row" data-type="beginner"><span class="row__day">Ср</span><span class="row__time">18:30</span><span class="row__name">Курс нижньої страховки</span><span class="tag tag--beginner">Новачки</span><span class="row__coach">Оксана</span></div>
+          <div class="row" data-type="kids"><span class="row__day">Чт</span><span class="row__time">16:30</span><span class="row__name">Дитяча секція 4–6</span><span class="tag tag--kids">Діти</span><span class="row__coach">Максим</span></div>
+          <div class="row" data-type="pro"><span class="row__day">Пт</span><span class="row__time">19:30</span><span class="row__name">Техніка трасолазіння</span><span class="tag tag--pro">Досвідчені</span><span class="row__coach">Оксана</span></div>
+          <div class="row" data-type="beginner"><span class="row__day">Сб</span><span class="row__time">11:00</span><span class="row__name">Перше заняття (безкоштовно)</span><span class="tag tag--beginner">Новачки</span><span class="row__coach">Ірина</span></div>
+          <div class="row" data-type="kids"><span class="row__day">Нд</span><span class="row__time">12:00</span><span class="row__name">Сімейний болдеринг</span><span class="tag tag--kids">Діти</span><span class="row__coach">Максим</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section prices" id="prices">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <h2>Ціни</h2>
+          <div class="toggle" role="group" aria-label="Тип відвідування">
+            <button class="toggle__btn is-active" data-period="single">Разово</button>
+            <button class="toggle__btn" data-period="month">Абонемент / міс</button>
+          </div>
+        </div>
+        <div class="prices__grid">
+          <article class="plan reveal">
+            <h3>Болдер</h3>
+            <p class="plan__desc">Тільки болдеринг-зал</p>
+            <p class="plan__price"><b data-single="250" data-month="1600">250</b> ₴<span data-single-label="/ візит" data-month-label="/ місяць">/ візит</span></p>
+            <ul><li>Болдеринг-зал</li><li>Фітнес-зона</li><li>Душ і шафка</li></ul>
+            <a href="#signup" class="btn btn--ghost">Обрати</a>
+          </article>
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Популярний</span>
+            <h3>Повний доступ</h3>
+            <p class="plan__desc">Усі три зали</p>
+            <p class="plan__price"><b data-single="380" data-month="2400">380</b> ₴<span data-single-label="/ візит" data-month-label="/ місяць">/ візит</span></p>
+            <ul><li>Усі зали без обмежень</li><li>Автостраховки</li><li>−20% на групові</li><li>Душ і шафка</li></ul>
+            <a href="#signup" class="btn">Обрати</a>
+          </article>
+          <article class="plan reveal">
+            <h3>Дитячий</h3>
+            <p class="plan__desc">4–14 років з тренером</p>
+            <p class="plan__price"><b data-single="300" data-month="1900">300</b> ₴<span data-single-label="/ заняття" data-month-label="/ 8 занять">/ заняття</span></p>
+            <ul><li>Заняття в групі до 8 дітей</li><li>Спорядження включено</li><li>Звіт батькам</li></ul>
+            <a href="#signup" class="btn btn--ghost">Обрати</a>
+          </article>
+        </div>
+        <p class="prices__note">Оренда скельників — 80 ₴, страхувальна система — 50 ₴.</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq__grid">
+        <div class="reveal"><h2>Часті питання</h2></div>
+        <div class="faq__list">
+          <details class="reveal" open>
+            <summary>Я ніколи не лазив. Мені можна?</summary>
+            <p>Звісно. Запишіться на безкоштовне перше заняття — інструктор покаже базову техніку, правила безпеки та підбере прості траси.</p>
+          </details>
+          <details class="reveal">
+            <summary>Що взяти з собою?</summary>
+            <p>Зручний спортивний одяг, що не сковує рухів. Скельники та магнезію можна взяти в оренду на рецепції.</p>
+          </details>
+          <details class="reveal">
+            <summary>З якого віку можна дітям?</summary>
+            <p>Дитячі групи — з 4 років. Діти до 14 лазять лише під наглядом тренера або дорослого, який пройшов інструктаж.</p>
+          </details>
+          <details class="reveal">
+            <summary>Чи можна заморозити абонемент?</summary>
+            <p>Так, один раз на місяць до 14 днів — за хворобою чи відпусткою, без доплат.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section signup" id="signup">
+      <div class="container signup__box reveal">
+        <div>
+          <h2>Перше заняття — <span class="hl">0 ₴</span></h2>
+          <p>Залиште номер — адміністратор передзвонить і підбере зручний час.</p>
+        </div>
+        <form class="signup__form" id="signupForm" novalidate>
+          <input type="text" name="name" placeholder="Ім'я" aria-label="Ім'я" required>
+          <input type="tel" name="phone" placeholder="+380" aria-label="Телефон" required>
+          <button class="btn" type="submit">Записатись</button>
+          <p class="signup__msg" id="signupMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo"><span class="logo__mark">▲</span>СКЕЛЯ</a>
+      <p>вул. Кирилівська, 41, Київ · щодня 8:00–23:00</p>
+      <p class="footer__copy">© 2026 Скеля. Демо-проєкт для портфоліо.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

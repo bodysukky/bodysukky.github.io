@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>М'ята — сучасна стоматологія в Одесі</title>
+  <meta name="description" content="Стоматологія М'ята: лікування без болю, імплантація, вирівнювання та гігієна. Онлайн-запис і прозорі ціни.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-3-2-9-2-11 3-2 6 2 10 3 15 1 4 2 7 4 7s2-6 4-6 2 6 4 6 3-3 4-7c1-5 5-9 3-15-2-5-8-5-11-3z"/></svg>
+        М'ята
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services">Послуги</a>
+        <a href="#doctors">Лікарі</a>
+        <a href="#booking">Запис</a>
+        <a href="#faq">Питання</a>
+      </nav>
+      <a href="tel:+380000000000" class="header__phone">+38 (000) 000-00-00</a>
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="chip">✦ Перша консультація — безкоштовно</span>
+          <h1>Стоматологія, до якої <span class="mark">не страшно</span> йти</h1>
+          <p class="hero__lead">Лікуємо під мікроскопом і з комп'ютерною анестезією. Пояснюємо план і вартість до початку — без сюрпризів у чеку.</p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn">Записатися онлайн</a>
+            <a href="#services" class="btn btn--light">Порахувати вартість</a>
+          </div>
+          <div class="hero__rating">
+            <div class="avatars"><i>ОК</i><i>МВ</i><i>ДС</i><i>+</i></div>
+            <p><b>4.9 ★</b> з 1 200+ відгуків пацієнтів</p>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="blob"></div>
+          <svg class="tooth" viewBox="0 0 200 220">
+            <defs>
+              <linearGradient id="toothG" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#ffffff"/>
+                <stop offset=".6" stop-color="#eef7f4"/>
+                <stop offset="1" stop-color="#cfe6df"/>
+              </linearGradient>
+            </defs>
+            <path d="M100 30 C78 14 36 10 26 46 C16 84 38 104 44 140 C50 176 58 206 74 206 C90 206 88 160 100 160 C112 160 110 206 126 206 C142 206 150 176 156 140 C162 104 184 84 174 46 C164 10 122 14 100 30 Z" fill="url(#toothG)" stroke="#0f3d3a" stroke-width="3"/>
+            <path d="M48 56 C52 40 66 34 78 36" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="78" cy="96" r="6" fill="#0f3d3a"/>
+            <circle cx="122" cy="96" r="6" fill="#0f3d3a"/>
+            <path d="M84 118 Q100 132 116 118" fill="none" stroke="#0f3d3a" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="66" cy="114" r="7" fill="#ffb4a8" opacity=".7"/>
+            <circle cx="134" cy="114" r="7" fill="#ffb4a8" opacity=".7"/>
+          </svg>
+          <span class="sparkle s1">✦</span><span class="sparkle s2">✦</span><span class="sparkle s3">✦</span>
+          <div class="float-card fc1"><b>0 болю</b><span>комп'ютерна анестезія</span></div>
+          <div class="float-card fc2"><b>15 років</b><span>досвіду команди</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST -->
+    <section class="trust">
+      <div class="container trust__inner">
+        <div><b>8 000+</b><span>пацієнтів</span></div>
+        <div><b>12</b><span>лікарів</span></div>
+        <div><b>10 років</b><span>гарантії на імпланти</span></div>
+        <div><b>7 днів</b><span>на тиждень</span></div>
+      </div>
+    </section>
+
+    <!-- SERVICES + CALC -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="chip">Послуги та ціни</span>
+          <h2>Оберіть, що потрібно, — порахуємо орієнтовну вартість</h2>
+        </div>
+        <div class="calc">
+          <div class="services" id="services-list">
+            <label class="service reveal">
+              <input type="checkbox" value="0" data-price="0" checked>
+              <span class="service__icon">🩺</span>
+              <span class="service__body"><b>Консультація та план лікування</b><small>Огляд, 3D-знімок, план з цінами</small></span>
+              <span class="service__price">0 ₴</span>
+            </label>
+            <label class="service reveal">
+              <input type="checkbox" data-price="1800">
+              <span class="service__icon">✨</span>
+              <span class="service__body"><b>Професійна гігієна</b><small>Ультразвук, Air Flow, полірування</small></span>
+              <span class="service__price">1 800 ₴</span>
+            </label>
+            <label class="service reveal">
+              <input type="checkbox" data-price="2400">
+              <span class="service__icon">🦷</span>
+              <span class="service__body"><b>Лікування карієсу</b><small>Пломба світлової полімеризації</small></span>
+              <span class="service__price">від 2 400 ₴</span>
+            </label>
+            <label class="service reveal">
+              <input type="checkbox" data-price="6500">
+              <span class="service__icon">🔬</span>
+              <span class="service__body"><b>Лікування каналів</b><small>Під мікроскопом, 1 канал</small></span>
+              <span class="service__price">від 6 500 ₴</span>
+            </label>
+            <label class="service reveal">
+              <input type="checkbox" data-price="5200">
+              <span class="service__icon">💎</span>
+              <span class="service__body"><b>Відбілювання</b><small>Система ZOOM, 1 візит</small></span>
+              <span class="service__price">5 200 ₴</span>
+            </label>
+            <label class="service reveal">
+              <input type="checkbox" data-price="28000">
+              <span class="service__icon">⚙️</span>
+              <span class="service__body"><b>Імплант під ключ</b><small>Імплант, абатмент, коронка</small></span>
+              <span class="service__price">від 28 000 ₴</span>
+            </label>
+          </div>
+
+          <aside class="summary" id="summary">
+            <p class="summary__label">Орієнтовна вартість</p>
+            <p class="summary__total"><span id="total">0</span> ₴</p>
+            <ul class="summary__list" id="summaryList"></ul>
+            <label class="switch">
+              <input type="checkbox" id="installment">
+              <span class="switch__track"></span>
+              Розстрочка 0% на 6 міс
+            </label>
+            <p class="summary__monthly" id="monthly" hidden>≈ <b></b> ₴ / міс</p>
+            <a href="#booking" class="btn btn--block">Записатися з цим планом</a>
+            <small class="summary__note">Точну ціну лікар назве після огляду.</small>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIRST VISIT -->
+    <section class="section visit">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="chip">Перший візит</span>
+          <h2>Як проходить знайомство</h2>
+        </div>
+        <ol class="timeline">
+          <li class="reveal"><span>1</span><h3>Чай і анкета</h3><p>5 хвилин у лаунж-зоні, поки ми готуємо кабінет.</p></li>
+          <li class="reveal"><span>2</span><h3>Огляд і 3D-знімок</h3><p>Лікар покаже на екрані, що відбувається з кожним зубом.</p></li>
+          <li class="reveal"><span>3</span><h3>План і ціна</h3><p>Отримуєте письмовий план з етапами та вартістю.</p></li>
+          <li class="reveal"><span>4</span><h3>Вирішуєте ви</h3><p>Почати одразу, пізніше чи подумати — без тиску.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DOCTORS -->
+    <section class="section" id="doctors">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <span class="chip">Команда</span>
+            <h2>Лікарі, яким довіряють</h2>
+          </div>
+          <div class="arrows">
+            <button class="arrow" id="prev" aria-label="Попередній">←</button>
+            <button class="arrow" id="next" aria-label="Наступний">→</button>
+          </div>
+        </div>
+        <div class="doctors" id="doctorsTrack">
+          <article class="doctor" style="--h:162">
+            <div class="doctor__photo"><span>ОК</span></div>
+            <h3>Олена Коваль</h3><p>Терапевт, ендодонтист</p><small>Стаж 14 років</small>
+          </article>
+          <article class="doctor" style="--h:200">
+            <div class="doctor__photo"><span>АМ</span></div>
+            <h3>Артем Мельник</h3><p>Хірург-імплантолог</p><small>Стаж 11 років</small>
+          </article>
+          <article class="doctor" style="--h:20">
+            <div class="doctor__photo"><span>ІБ</span></div>
+            <h3>Ірина Бондар</h3><p>Ортодонт, елайнери</p><small>Стаж 9 років</small>
+          </article>
+          <article class="doctor" style="--h:270">
+            <div class="doctor__photo"><span>ДС</span></div>
+            <h3>Денис Савчук</h3><p>Ортопед, вініри</p><small>Стаж 12 років</small>
+          </article>
+          <article class="doctor" style="--h:120">
+            <div class="doctor__photo"><span>ЮП</span></div>
+            <h3>Юлія Петренко</h3><p>Дитячий стоматолог</p><small>Стаж 8 років</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking" id="booking">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="chip chip--dark">Онлайн-запис</span>
+          <h2>Оберіть зручний час</h2>
+        </div>
+        <form class="booker" id="booker" novalidate>
+          <div class="booker__main">
+            <fieldset>
+              <legend>1. Лікар</legend>
+              <select id="doctorSelect" name="doctor">
+                <option>Будь-який вільний лікар</option>
+                <option>Олена Коваль — терапевт</option>
+                <option>Артем Мельник — хірург</option>
+                <option>Ірина Бондар — ортодонт</option>
+                <option>Денис Савчук — ортопед</option>
+                <option>Юлія Петренко — дитячий</option>
+              </select>
+            </fieldset>
+            <fieldset>
+              <legend>2. Дата</legend>
+              <div class="days" id="days"></div>
+            </fieldset>
+            <fieldset>
+              <legend>3. Час</legend>
+              <div class="slots" id="slots"></div>
+            </fieldset>
+            <fieldset class="booker__contacts">
+              <legend>4. Контакти</legend>
+              <input type="text" name="name" placeholder="Ім'я" aria-label="Ім'я">
+              <input type="tel" name="phone" placeholder="+380" aria-label="Телефон">
+            </fieldset>
+          </div>
+          <aside class="booker__side">
+            <h3>Ваш запис</h3>
+            <dl>
+              <div><dt>Лікар</dt><dd id="sDoctor">Будь-який вільний лікар</dd></div>
+              <div><dt>Дата</dt><dd id="sDate">—</dd></div>
+              <div><dt>Час</dt><dd id="sTime">—</dd></div>
+            </dl>
+            <button type="submit" class="btn btn--block btn--mint">Підтвердити запис</button>
+            <p class="booker__msg" id="bookMsg" role="status"></p>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="chip">Відгуки</span>
+          <h2>Пацієнти про нас</h2>
+        </div>
+        <div class="reviews">
+          <figure class="review reveal"><div class="stars">★★★★★</div><blockquote>«Вперше в житті лікувала канал і нічого не відчула. Лікарка все пояснювала по ходу.»</blockquote><figcaption>Марина, 34</figcaption></figure>
+          <figure class="review reveal"><div class="stars">★★★★★</div><blockquote>«Ціна в кінці збіглася з планом до гривні. Рідкість, якщо чесно.»</blockquote><figcaption>Віталій, 41</figcaption></figure>
+          <figure class="review reveal"><div class="stars">★★★★★</div><blockquote>«Син (6 років) тепер сам просить піти до Юлії. Це щось неймовірне.»</blockquote><figcaption>Катерина, мама</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <div class="reveal">
+          <span class="chip">Питання</span>
+          <h2>Часто питають</h2>
+          <p class="faq__hint">Не знайшли відповідь? Напишіть нам у Telegram — відповідаємо за 10 хвилин.</p>
+        </div>
+        <div class="faq__list">
+          <details class="reveal" open><summary>Чи буде боляче?</summary><p>Ні. Використовуємо комп'ютерну анестезію — препарат вводиться повільно й точно, тому навіть укол майже не відчувається.</p></details>
+          <details class="reveal"><summary>Скільки коштує перший візит?</summary><p>Консультація, огляд і план лікування — безкоштовно. 3D-знімок, якщо він потрібен, — 900 ₴.</p></details>
+          <details class="reveal"><summary>Чи працюєте з дітьми?</summary><p>Так, з 3 років. Є окремий дитячий кабінет і лікарка, яка спеціалізується на маленьких пацієнтах.</p></details>
+          <details class="reveal"><summary>Можна оплатити частинами?</summary><p>Так, розстрочка 0% до 6 місяців від банків-партнерів на суму від 5 000 ₴.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#" class="logo logo--light">М'ята</a>
+        <p>вул. Грецька, 20, Одеса<br>Щодня 9:00–21:00</p>
+      </div>
+      <div class="footer__cols">
+        <a href="#services">Послуги</a><a href="#doctors">Лікарі</a><a href="#booking">Запис</a><a href="#faq">Питання</a>
+      </div>
+      <p class="footer__copy">© 2026 М'ята. Демо-проєкт для портфоліо.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

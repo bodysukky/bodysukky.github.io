@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Зерно — кав'ярня та обсмажка у Львові</title>
+  <meta name="description" content="Кав'ярня спешелті та власна обсмажка у Львові. Свіжа кава щотижня, сніданки та доставка зерна.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Зерно<span>.</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">Про нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#beans">Зерно</a>
+        <a href="#visit">Як знайти</a>
+      </nav>
+      <a href="#visit" class="btn btn--small header__cta">Забронювати стіл</a>
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Обсмажуємо щовівторка з 2019 року</p>
+          <h1>Кава, яку<br>смажать <em>за стіною</em></h1>
+          <p class="hero__lead">Маленька кав'ярня на Підвальній з власним ростером. Пийте на місці, беріть зерно додому або замовляйте підписку.</p>
+          <div class="hero__actions">
+            <a href="#menu" class="btn">Дивитися меню</a>
+            <a href="#beans" class="btn btn--ghost">Купити зерно</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>12</strong> сортів у ротації</li>
+            <li><strong>4.9</strong> на Google Maps</li>
+            <li><strong>7:30</strong> відкриваємось</li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <svg class="cup" viewBox="0 0 300 300">
+            <defs>
+              <linearGradient id="cupBody" x1="0" x2="1">
+                <stop offset="0" stop-color="#e9ddcc"/>
+                <stop offset=".22" stop-color="#fffaf2"/>
+                <stop offset=".45" stop-color="#fbf3e6"/>
+                <stop offset=".8" stop-color="#e2d2bc"/>
+                <stop offset="1" stop-color="#c9b398"/>
+              </linearGradient>
+              <linearGradient id="cupInner" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d9c8b0"/>
+                <stop offset="1" stop-color="#fffaf2"/>
+              </linearGradient>
+              <radialGradient id="coffee" cx=".5" cy=".55" r=".6">
+                <stop offset="0" stop-color="#c58a5a"/>
+                <stop offset=".6" stop-color="#8a5130"/>
+                <stop offset="1" stop-color="#4a2716"/>
+              </radialGradient>
+              <linearGradient id="saucer" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fffaf2"/>
+                <stop offset="1" stop-color="#d8c6ad"/>
+              </linearGradient>
+              <linearGradient id="handle" x1="0" x2="1">
+                <stop offset="0" stop-color="#e8dac6"/>
+                <stop offset=".5" stop-color="#fffaf2"/>
+                <stop offset="1" stop-color="#c9b398"/>
+              </linearGradient>
+              <filter id="soft"><feGaussianBlur stdDeviation="1.6"/></filter>
+            </defs>
+
+            <!-- steam -->
+            <g class="steam" fill="none" stroke="#fffaf2" stroke-width="7" stroke-linecap="round" filter="url(#soft)">
+              <path d="M112 110 C98 92 126 80 112 62 C98 44 126 32 112 14"/>
+              <path d="M142 104 C128 86 156 74 142 56 C128 38 156 26 142 8"/>
+              <path d="M172 110 C158 92 186 80 172 62 C158 44 186 32 172 14"/>
+            </g>
+
+            <!-- shadow + saucer -->
+            <ellipse cx="146" cy="258" rx="118" ry="18" fill="#000" opacity=".22" filter="url(#soft)"/>
+            <ellipse cx="142" cy="244" rx="116" ry="28" fill="url(#saucer)"/>
+            <ellipse cx="142" cy="240" rx="80" ry="16" fill="#e6d6c0"/>
+            <ellipse cx="142" cy="238" rx="64" ry="11" fill="#f6ede0"/>
+
+            <!-- handle -->
+            <path d="M210 150 C262 140 268 206 204 214" fill="none" stroke="#b89d7e" stroke-width="20" stroke-linecap="round"/>
+            <path d="M210 150 C262 140 268 206 204 214" fill="none" stroke="url(#handle)" stroke-width="15" stroke-linecap="round"/>
+
+            <!-- body -->
+            <path d="M64 128 L220 128 C220 190 204 232 142 238 C80 232 64 190 64 128 Z" fill="url(#cupBody)"/>
+            <path d="M84 150 C84 190 94 214 118 226" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+
+            <!-- rim + coffee -->
+            <ellipse cx="142" cy="128" rx="78" ry="19" fill="url(#cupInner)"/>
+            <ellipse cx="142" cy="130" rx="69" ry="14" fill="url(#coffee)"/>
+            <path d="M142 141 C126 132 118 124 126 120 C132 117 138 120 142 125 C146 120 152 117 158 120 C166 124 158 132 142 141 Z" fill="#f3dfc4" opacity=".95"/>
+            <ellipse cx="142" cy="128" rx="78" ry="19" fill="none" stroke="#fffaf2" stroke-width="2.5"/>
+          </svg>
+          <div class="badge-round">
+            <svg viewBox="0 0 100 100">
+              <defs><path id="circle" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+              <text><textPath href="#circle">свіжа обсмажка • свіжа обсмажка • </textPath></text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Ефіопія Ґуджі</span><span>✦</span><span>Колумбія Уїла</span><span>✦</span><span>Кенія Ньєрі</span><span>✦</span><span>Бразилія Серрадо</span><span>✦</span><span>Гватемала Антигуа</span><span>✦</span>
+        <span>Ефіопія Ґуджі</span><span>✦</span><span>Колумбія Уїла</span><span>✦</span><span>Кенія Ньєрі</span><span>✦</span><span>Бразилія Серрадо</span><span>✦</span><span>Гватемала Антигуа</span><span>✦</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="reveal">
+          <p class="eyebrow">Про нас</p>
+          <h2>Від зеленого зерна до вашої чашки — 20 метрів</h2>
+        </div>
+        <div class="about__text reveal">
+          <p>Ми купуємо зелене зерно напряму у фермерів і невеликих імпортерів, обсмажуємо невеликими партіями по 5 кг і варимо тут же. Тому знаємо про кожну чашку все: звідки, коли і як.</p>
+          <div class="steps">
+            <div class="step"><span>01</span><h3>Відбір</h3><p>Дегустуємо десятки зразків, лишаємо 3–4 за сезон.</p></div>
+            <div class="step"><span>02</span><h3>Обсмажка</h3><p>Щовівторка, профілі під еспресо та фільтр.</p></div>
+            <div class="step"><span>03</span><h3>Відпочинок</h3><p>5–7 днів, щоб розкрився смак. Тоді — у чашку.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Меню</p>
+          <h2>Що наливаємо сьогодні</h2>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab is-active" data-tab="coffee" role="tab">Кава</button>
+          <button class="tab" data-tab="alt" role="tab">Не кава</button>
+          <button class="tab" data-tab="food" role="tab">Їжа</button>
+        </div>
+        <div class="menu__panel is-active" data-panel="coffee">
+          <div class="menu__item"><div><h3>Еспресо</h3><p>Ефіопія або бленд дня</p></div><span class="dots"></span><b>55 ₴</b></div>
+          <div class="menu__item"><div><h3>Флет вайт</h3><p>Подвійний еспресо, оксамитове молоко</p></div><span class="dots"></span><b>85 ₴</b></div>
+          <div class="menu__item"><div><h3>Капучино</h3><p>250 мл, можна на вівсяному</p></div><span class="dots"></span><b>80 ₴</b></div>
+          <div class="menu__item"><div><h3>V60</h3><p>Фільтр на вибір з трьох сортів</p></div><span class="dots"></span><b>95 ₴</b></div>
+          <div class="menu__item"><div><h3>Колд брю</h3><p>Настоюємо 18 годин</p></div><span class="dots"></span><b>90 ₴</b></div>
+          <div class="menu__item"><div><h3>Еспресо-тонік</h3><p>Тонік, лайм, лід</p></div><span class="dots"></span><b>100 ₴</b></div>
+        </div>
+        <div class="menu__panel" data-panel="alt">
+          <div class="menu__item"><div><h3>Матча лате</h3><p>Японська церемоніальна матча</p></div><span class="dots"></span><b>110 ₴</b></div>
+          <div class="menu__item"><div><h3>Какао</h3><p>Бельгійський шоколад 54%</p></div><span class="dots"></span><b>85 ₴</b></div>
+          <div class="menu__item"><div><h3>Чай пуер</h3><p>Чайник на двох</p></div><span class="dots"></span><b>120 ₴</b></div>
+          <div class="menu__item"><div><h3>Лимонад</h3><p>Обліпиха та розмарин</p></div><span class="dots"></span><b>90 ₴</b></div>
+        </div>
+        <div class="menu__panel" data-panel="food">
+          <div class="menu__item"><div><h3>Круасан</h3><p>Масляний, з нашої пекарні</p></div><span class="dots"></span><b>65 ₴</b></div>
+          <div class="menu__item"><div><h3>Сирники</h3><p>Зі сметаною та ягідним соусом</p></div><span class="dots"></span><b>160 ₴</b></div>
+          <div class="menu__item"><div><h3>Тост з авокадо</h3><p>Яйце пашот, на заквасці</p></div><span class="dots"></span><b>185 ₴</b></div>
+          <div class="menu__item"><div><h3>Банановий хліб</h3><p>З горіхами пекан</p></div><span class="dots"></span><b>75 ₴</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section beans" id="beans">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Зерно додому</p>
+          <h2>Свіжа обсмажка щотижня</h2>
+        </div>
+        <div class="beans__grid">
+          <article class="bean reveal" style="--c:#d98b5f">
+            <div class="bean__top"><span class="bean__tag">Фільтр</span><span>250 г</span></div>
+            <h3>Ефіопія Ґуджі</h3>
+            <p class="bean__notes">Бергамот · персик · жасмин</p>
+            <div class="bean__bar"><span style="width:30%"></span></div>
+            <small>Світла обсмажка</small>
+            <div class="bean__foot"><b>420 ₴</b><button class="add" data-name="Ефіопія Ґуджі">+ У кошик</button></div>
+          </article>
+          <article class="bean reveal" style="--c:#a85c3b">
+            <div class="bean__top"><span class="bean__tag">Еспресо</span><span>250 г</span></div>
+            <h3>Колумбія Уїла</h3>
+            <p class="bean__notes">Карамель · червоне яблуко · какао</p>
+            <div class="bean__bar"><span style="width:55%"></span></div>
+            <small>Середня обсмажка</small>
+            <div class="bean__foot"><b>380 ₴</b><button class="add" data-name="Колумбія Уїла">+ У кошик</button></div>
+          </article>
+          <article class="bean reveal" style="--c:#6b3a26">
+            <div class="bean__top"><span class="bean__tag">Бленд</span><span>1 кг</span></div>
+            <h3>Підвальна</h3>
+            <p class="bean__notes">Молочний шоколад · горіх · фінік</p>
+            <div class="bean__bar"><span style="width:75%"></span></div>
+            <small>Середньо-темна обсмажка</small>
+            <div class="bean__foot"><b>1150 ₴</b><button class="add" data-name="Бленд Підвальна">+ У кошик</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Відгуки</p>
+          <h2>Що кажуть гості</h2>
+        </div>
+        <div class="reviews__grid">
+          <blockquote class="review reveal"><p>«Найкращий фільтр у місті. Бариста завжди розкаже, що в чашці, і без снобізму.»</p><cite>Олена, приходить щоранку</cite></blockquote>
+          <blockquote class="review reveal"><p>«Взяв підписку на зерно пів року тому — ні разу не пошкодував. Приходить ще теплим.»</p><cite>Андрій, підписник</cite></blockquote>
+          <blockquote class="review reveal"><p>«Сирники тут — окрема причина прокинутись у суботу раніше.»</p><cite>Марта, гостя</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit">
+      <div class="container visit__grid">
+        <div class="reveal">
+          <p class="eyebrow">Як знайти</p>
+          <h2>Заходьте на каву</h2>
+          <dl class="info">
+            <div><dt>Адреса</dt><dd>вул. Підвальна, 7, Львів</dd></div>
+            <div><dt>Пн–Пт</dt><dd>7:30 — 20:00</dd></div>
+            <div><dt>Сб–Нд</dt><dd>9:00 — 21:00</dd></div>
+            <div><dt>Телефон</dt><dd><a href="tel:+380000000000">+38 (000) 000-00-00</a></dd></div>
+          </dl>
+        </div>
+        <form class="form reveal" id="booking" novalidate>
+          <h3>Забронювати стіл</h3>
+          <label>Ім'я<input type="text" name="name" required placeholder="Як до вас звертатись"></label>
+          <label>Телефон<input type="tel" name="phone" required placeholder="+380"></label>
+          <div class="form__row">
+            <label>Дата<input type="date" name="date" required></label>
+            <label>Гостей
+              <select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select>
+            </label>
+          </div>
+          <button type="submit" class="btn">Надіслати</button>
+          <p class="form__msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo">Зерно<span>.</span></a>
+      <p>© 2026 Зерно. Демо-проєкт для портфоліо.</p>
+      <div class="footer__links"><a href="#">Instagram</a><a href="#">Telegram</a></div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

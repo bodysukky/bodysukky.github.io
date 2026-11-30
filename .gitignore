@@ -1,0 +1,10 @@
+# Local tooling
+.claude/
+
+# Screenshots are for the Freelancehunt portfolio, not the live sites
+screenshots/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
