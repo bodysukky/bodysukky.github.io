@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Глина — авторська кераміка ручної роботи</title>
+  <meta name="description" content="Інтернет-магазин авторської кераміки: чашки, тарілки, вази та глечики ручної роботи. Доставка по Україні.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">Безкоштовна доставка від 1 500 ₴ · Кожен виріб унікальний</div>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">глина</a>
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#about">Майстерня</a>
+        <a href="#care">Догляд</a>
+      </nav>
+      <button class="cart-btn" id="cartOpen" aria-label="Відкрити кошик">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Майстерня в Києві · з 2020</p>
+          <h1>Посуд, який <em>тримали в руках</em> до вас</h1>
+          <p class="hero__lead">Кожна чашка й тарілка зліплена вручну, покрита авторською глазур'ю та випалена двічі. Жодного однакового виробу.</p>
+          <a href="#catalog" class="btn">До каталогу</a>
+        </div>
+        <div class="hero__shelf" id="heroShelf" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="catalog__head">
+          <h2>Каталог</h2>
+          <div class="toolbar">
+            <label class="search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input type="search" id="search" placeholder="Пошук" aria-label="Пошук товарів">
+            </label>
+            <select id="sort" aria-label="Сортування">
+              <option value="popular">Спочатку популярні</option>
+              <option value="cheap">Спочатку дешевші</option>
+              <option value="expensive">Спочатку дорожчі</option>
+              <option value="new">Новинки</option>
+            </select>
+          </div>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Категорії"></div>
+        <p class="catalog__count" id="count"></p>
+        <div class="grid" id="grid"></div>
+        <p class="empty" id="empty" hidden>Нічого не знайшли. Спробуйте інший запит.</p>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about__inner">
+        <div>
+          <p class="eyebrow">Майстерня</p>
+          <h2>Від грудки глини до вашого столу — 3 тижні</h2>
+        </div>
+        <ol class="process">
+          <li><b>Ліплення</b><span>Гончарний круг або ручна формовка</span></li>
+          <li><b>Сушіння</b><span>7–10 днів, щоб виріб не тріснув</span></li>
+          <li><b>Перший випал</b><span>900 °C — глина стає «бісквітом»</span></li>
+          <li><b>Глазурування</b><span>Авторські глазурі, змішані вручну</span></li>
+          <li><b>Другий випал</b><span>1240 °C — посуд стає міцним і безпечним</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section care" id="care">
+      <div class="container care__grid">
+        <div class="care__item"><span>🍽</span><h3>Для їжі</h3><p>Харчові глазурі без свинцю.</p></div>
+        <div class="care__item"><span>🫧</span><h3>Посудомийка</h3><p>Можна, але руками — довше прослужить.</p></div>
+        <div class="care__item"><span>📦</span><h3>Пакування</h3><p>Кожен виріб у крафтовій коробці з наповнювачем.</p></div>
+        <div class="care__item"><span>↩️</span><h3>Повернення</h3><p>14 днів, якщо виріб не підійшов.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">глина</span>
+      <p>© 2026 Глина. Демо-проєкт для портфоліо — замовлення не обробляються.</p>
+    </div>
+  </footer>
+
+  <!-- Product modal -->
+  <div class="overlay" id="productModal" hidden>
+    <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+      <button class="close" data-close aria-label="Закрити">×</button>
+      <div class="product-modal__art" id="pmArt"></div>
+      <div class="product-modal__info">
+        <p class="eyebrow" id="pmCat"></p>
+        <h3 id="pmTitle"></h3>
+        <p class="product-modal__price" id="pmPrice"></p>
+        <p class="product-modal__desc" id="pmDesc"></p>
+        <dl class="specs" id="pmSpecs"></dl>
+        <div class="qty-row">
+          <div class="qty"><button data-q="-1" aria-label="Менше">−</button><span id="pmQty">1</span><button data-q="1" aria-label="Більше">+</button></div>
+          <button class="btn" id="pmAdd">Додати в кошик</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <div class="overlay overlay--drawer" id="cart" hidden>
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="drawer__head">
+        <h3 id="cartTitle">Кошик</h3>
+        <button class="close" data-close aria-label="Закрити">×</button>
+      </div>
+      <div class="ship">
+        <p id="shipText"></p>
+        <div class="ship__bar"><span id="shipBar"></span></div>
+      </div>
+      <ul class="cart-list" id="cartList"></ul>
+      <p class="cart-empty" id="cartEmpty">Кошик порожній. Час обрати щось гарне ✦</p>
+      <div class="drawer__foot" id="cartFoot">
+        <div class="total"><span>Разом</span><b id="cartTotal">0 ₴</b></div>
+        <button class="btn btn--block" id="checkoutOpen">Оформити замовлення</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Checkout -->
+  <div class="overlay" id="checkout" hidden>
+    <div class="checkout" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+      <button class="close" data-close aria-label="Закрити">×</button>
+      <h3 id="coTitle">Оформлення замовлення</h3>
+      <ol class="steps" id="steps">
+        <li class="is-active">Контакти</li><li>Доставка</li><li>Оплата</li>
+      </ol>
+      <form id="coForm" novalidate>
+        <fieldset class="co-step is-active" data-step="0">
+          <label>Ім'я та прізвище<input name="name" required autocomplete="name"></label>
+          <label>Телефон<input name="phone" type="tel" required placeholder="+380" autocomplete="tel"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        </fieldset>
+        <fieldset class="co-step" data-step="1">
+          <div class="radio-cards">
+            <label class="radio-card"><input type="radio" name="delivery" value="np" checked><span><b>Нова пошта</b><small>Відділення · 1–2 дні · 80 ₴</small></span></label>
+            <label class="radio-card"><input type="radio" name="delivery" value="courier"><span><b>Кур'єр по Києву</b><small>Сьогодні або завтра · 150 ₴</small></span></label>
+            <label class="radio-card"><input type="radio" name="delivery" value="pickup"><span><b>Самовивіз</b><small>Майстерня на Подолі · безкоштовно</small></span></label>
+          </div>
+          <label class="addr">Місто та відділення / адреса<input name="address" required></label>
+        </fieldset>
+        <fieldset class="co-step" data-step="2">
+          <div class="radio-cards">
+            <label class="radio-card"><input type="radio" name="pay" value="card" checked><span><b>Карткою онлайн</b><small>Visa / Mastercard, Apple Pay</small></span></label>
+            <label class="radio-card"><input type="radio" name="pay" value="cod"><span><b>Накладений платіж</b><small>Оплата при отриманні</small></span></label>
+          </div>
+          <div class="summary" id="coSummary"></div>
+        </fieldset>
+        <p class="co-msg" id="coMsg" role="status"></p>
+        <div class="co-nav">
+          <button type="button" class="btn btn--ghost" id="coBack">Назад</button>
+          <button type="submit" class="btn" id="coNext">Далі</button>
+        </div>
+      </form>
+      <div class="success" id="coSuccess" hidden>
+        <div class="success__icon">✓</div>
+        <h3>Дякуємо за замовлення!</h3>
+        <p id="successText"></p>
+        <button class="btn" data-close>Продовжити покупки</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

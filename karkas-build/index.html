@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каркас — ремонт і будівництво під ключ у Дніпрі</title>
+  <meta name="description" content="Будівельна компанія Каркас: ремонт квартир, будівництво будинків і комерційних приміщень під ключ. Калькулятор вартості ремонту онлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo"><span class="logo__mark"></span>КАРКАС</a>
+      <nav class="nav">
+        <a href="#calc">Калькулятор</a>
+        <a href="#projects">Об'єкти</a>
+        <a href="#stages">Етапи</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+      <a href="tel:+380000000000" class="phone">+38 (000) 000-00-00</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="tag">Дніпро та область · 12 років на ринку</p>
+          <h1>Ремонт<br>під ключ <span>з фіксованою<br>ціною</span></h1>
+          <p class="hero__lead">Кошторис не зросте після підписання договору. Фотозвіт щодня, оплата поетапно, гарантія 5 років.</p>
+          <div class="hero__actions">
+            <a href="#calc" class="btn">Розрахувати вартість</a>
+            <a href="#projects" class="btn btn--line">Наші об'єкти</a>
+          </div>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <svg viewBox="0 0 420 420">
+            <rect x="40" y="120" width="300" height="270" fill="#1b1b1b"/>
+            <g fill="#2a2a2a">
+              <rect x="70" y="150" width="60" height="50"/><rect x="160" y="150" width="60" height="50"/><rect x="250" y="150" width="60" height="50"/>
+              <rect x="70" y="230" width="60" height="50"/><rect x="160" y="230" width="60" height="50"/><rect x="250" y="230" width="60" height="50"/>
+            </g>
+            <g fill="#ffc21a">
+              <rect x="70" y="150" width="60" height="50" class="win w1"/><rect x="250" y="230" width="60" height="50" class="win w2"/><rect x="160" y="150" width="60" height="50" class="win w3"/>
+            </g>
+            <rect x="160" y="310" width="60" height="80" fill="#ffc21a"/>
+            <path d="M20 120 L190 30 L360 120Z" fill="#1b1b1b"/>
+            <g class="crane">
+              <rect x="372" y="20" width="10" height="370" fill="#ffc21a"/>
+              <rect x="210" y="20" width="200" height="10" fill="#ffc21a"/>
+              <line x1="240" y1="30" x2="240" y2="96" stroke="#1b1b1b" stroke-width="2" class="rope"/>
+              <rect x="222" y="96" width="36" height="22" fill="#1b1b1b" class="block"/>
+            </g>
+            <rect x="0" y="390" width="420" height="30" fill="#1b1b1b"/>
+            <g fill="#ffc21a"><rect x="10" y="400" width="40" height="8"/><rect x="90" y="400" width="40" height="8"/><rect x="170" y="400" width="40" height="8"/><rect x="250" y="400" width="40" height="8"/><rect x="330" y="400" width="40" height="8"/></g>
+          </svg>
+        </div>
+      </div>
+      <div class="container stats">
+        <div><b>640+</b><span>завершених об'єктів</span></div>
+        <div><b>5 років</b><span>гарантії на роботи</span></div>
+        <div><b>0 ₴</b><span>доплат понад кошторис</span></div>
+        <div><b>48</b><span>майстрів у штаті</span></div>
+      </div>
+    </section>
+
+    <section class="section calc-section" id="calc">
+      <div class="container">
+        <div class="head">
+          <p class="tag">Калькулятор</p>
+          <h2>Скільки коштуватиме ваш ремонт</h2>
+        </div>
+        <form class="calc" id="calc-form" onsubmit="return false">
+          <div class="calc__fields">
+            <fieldset>
+              <legend>Тип ремонту</legend>
+              <div class="seg" role="radiogroup">
+                <label><input type="radio" name="type" value="2500" checked><span><b>Косметичний</b><small>від 2 500 ₴/м²</small></span></label>
+                <label><input type="radio" name="type" value="5200"><span><b>Капітальний</b><small>від 5 200 ₴/м²</small></span></label>
+                <label><input type="radio" name="type" value="8900"><span><b>Дизайнерський</b><small>від 8 900 ₴/м²</small></span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Площа: <output id="areaOut">60</output> м²</legend>
+              <input type="range" id="area" name="area" min="20" max="250" step="1" value="60">
+              <div class="range-scale"><span>20</span><span>250 м²</span></div>
+            </fieldset>
+            <fieldset>
+              <legend>Житло</legend>
+              <div class="seg seg--2">
+                <label><input type="radio" name="home" value="1" checked><span><b>Новобудова</b></span></label>
+                <label><input type="radio" name="home" value="1.15"><span><b>Вторинне</b><small>+15% за демонтаж</small></span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Додатково</legend>
+              <div class="checks">
+                <label><input type="checkbox" name="extra" value="450" data-per="m2"><span>Заміна електрики</span><em>450 ₴/м²</em></label>
+                <label><input type="checkbox" name="extra" value="38000"><span>Сантехніка під ключ</span><em>38 000 ₴</em></label>
+                <label><input type="checkbox" name="extra" value="600" data-per="m2"><span>Дизайн-проєкт</span><em>600 ₴/м²</em></label>
+                <label><input type="checkbox" name="extra" value="320" data-per="m2"><span>Тепла підлога</span><em>320 ₴/м²</em></label>
+              </div>
+            </fieldset>
+          </div>
+          <aside class="calc__result">
+            <p class="calc__label">Орієнтовна вартість робіт</p>
+            <p class="calc__total"><span id="total">0</span> ₴</p>
+            <div class="calc__meta">
+              <div><span>Термін</span><b id="term">—</b></div>
+              <div><span>За м²</span><b id="perM2">—</b></div>
+            </div>
+            <div class="calc__bars" id="bars"></div>
+            <a href="#contact" class="btn btn--block" id="calcCta">Отримати точний кошторис</a>
+            <small>Матеріали рахуються окремо. Точну ціну назве інженер після безкоштовного заміру.</small>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="head head--row">
+          <div>
+            <p class="tag">Портфоліо</p>
+            <h2>Наші об'єкти</h2>
+          </div>
+          <div class="filters" id="filters">
+            <button class="is-active" data-f="all">Усі</button>
+            <button data-f="flat">Квартири</button>
+            <button data-f="house">Будинки</button>
+            <button data-f="biz">Комерція</button>
+          </div>
+        </div>
+        <div class="projects" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <section class="section stages" id="stages">
+      <div class="container">
+        <div class="head">
+          <p class="tag">Як працюємо</p>
+          <h2>5 етапів без сюрпризів</h2>
+        </div>
+        <ol class="stages__list">
+          <li><span>01</span><h3>Замір</h3><p>Інженер приїде безкоштовно протягом 2 днів.</p></li>
+          <li><span>02</span><h3>Кошторис</h3><p>Детальний, по кожній роботі. Ціна фіксується в договорі.</p></li>
+          <li><span>03</span><h3>Договір</h3><p>Терміни, штрафи за затримку, графік оплат.</p></li>
+          <li><span>04</span><h3>Роботи</h3><p>Щоденний фотозвіт у Telegram та особистий прораб.</p></li>
+          <li><span>05</span><h3>Здача</h3><p>Приймаєте об'єкт за чеклистом із 120 пунктів.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div>
+          <p class="tag">Безкоштовний замір</p>
+          <h2>Залиште заявку — інженер приїде протягом 2 днів</h2>
+          <p class="contact__calc" id="contactCalc"></p>
+        </div>
+        <form class="form" id="leadForm" novalidate>
+          <input type="text" name="name" placeholder="Ім'я" aria-label="Ім'я">
+          <input type="tel" name="phone" placeholder="+380" aria-label="Телефон">
+          <input type="text" name="address" placeholder="Адреса об'єкта (необов'язково)" aria-label="Адреса об'єкта">
+          <button class="btn btn--dark btn--block" type="submit">Викликати інженера</button>
+          <p class="form__msg" id="leadMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo"><span class="logo__mark"></span>КАРКАС</span>
+      <p>пр. Дмитра Яворницького, 50, Дніпро · © 2026 Каркас. Демо-проєкт для портфоліо.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Піт-стоп — автосервіс у Києві · ціни онлайн</title>
+  <meta name="description" content="Автосервіс Піт-стоп: ТО, діагностика, ремонт ходової та шиномонтаж. Розрахунок вартості під ваше авто і відстеження статусу ремонту онлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,500;0,700;0,800;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo"><span class="logo__flag"></span>ПІТ-СТОП</a>
+      <nav class="nav">
+        <a href="#price">Ціни</a>
+        <a href="#track">Статус ремонту</a>
+        <a href="#book">Запис</a>
+      </nav>
+      <a href="tel:+380000000000" class="phone">+38 (000) 000-00-00</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <p class="chip">Київ, Оболонь · 8:00–21:00 без вихідних</p>
+          <h1>Ремонт без<br><span>«ну, тут ще<br>треба поміняти»</span></h1>
+          <p class="hero__lead">Показуємо ціну до початку робіт, фото та відео кожної знятої деталі — у Telegram. Ви платите тільки за те, що погодили.</p>
+          <div class="hero__actions">
+            <a href="#price" class="btn">Розрахувати ціну</a>
+            <a href="#track" class="btn btn--ghost">Де моє авто?</a>
+          </div>
+        </div>
+        <div class="hero__car" aria-hidden="true">
+          <svg viewBox="0 0 520 300">
+            <ellipse cx="260" cy="262" rx="230" ry="14" fill="#000" opacity=".5"/>
+            <g class="speedlines" stroke="#ff6a13" stroke-width="4" stroke-linecap="round">
+              <line x1="0" y1="150" x2="60" y2="150"/><line x1="20" y1="190" x2="70" y2="190"/><line x1="0" y1="225" x2="40" y2="225"/>
+            </g>
+            <path d="M70 220 L70 180 Q72 160 100 154 L170 146 L230 102 Q246 92 270 92 L350 92 Q378 92 398 112 L440 150 L470 158 Q490 164 490 186 L490 220 Z" fill="#ff6a13"/>
+            <path d="M246 112 L270 104 L340 104 Q360 104 374 118 L398 146 L222 146 Z" fill="#1d2127"/>
+            <path d="M300 104 L300 146" stroke="#ff6a13" stroke-width="6"/>
+            <rect x="80" y="196" width="400" height="10" fill="#d9520a"/>
+            <circle cx="474" cy="176" r="8" fill="#ffe7b3"/>
+            <rect x="72" y="170" width="18" height="10" rx="3" fill="#b8390a"/>
+            <g class="wheel" style="transform-origin:150px 222px">
+              <circle cx="150" cy="222" r="38" fill="#111"/><circle cx="150" cy="222" r="22" fill="#5c636e"/>
+              <path d="M150 200 V244 M128 222 H172 M134 206 L166 238 M166 206 L134 238" stroke="#2a2f36" stroke-width="5"/>
+            </g>
+            <g class="wheel" style="transform-origin:400px 222px">
+              <circle cx="400" cy="222" r="38" fill="#111"/><circle cx="400" cy="222" r="22" fill="#5c636e"/>
+              <path d="M400 200 V244 M378 222 H422 M384 206 L416 238 M416 206 L384 238" stroke="#2a2f36" stroke-width="5"/>
+            </g>
+          </svg>
+          <div class="hero__stat"><b>4.9</b><span>★ 860 відгуків</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="price">
+      <div class="container">
+        <div class="head">
+          <p class="kicker">01 / Ціни під ваше авто</p>
+          <h2>Оберіть авто та послуги</h2>
+        </div>
+        <div class="config">
+          <div class="config__left">
+            <div class="car-pick">
+              <label>Марка<select id="brand"></select></label>
+              <label>Модель<select id="model"></select></label>
+              <label>Рік<select id="year"></select></label>
+            </div>
+            <p class="car-note" id="carNote"></p>
+            <div class="services" id="services"></div>
+          </div>
+          <aside class="bill">
+            <p class="bill__car" id="billCar"></p>
+            <ul class="bill__list" id="billList"></ul>
+            <div class="bill__row"><span>Час у сервісі</span><b id="billTime">—</b></div>
+            <div class="bill__total"><span>Разом</span><b id="billTotal">0 ₴</b></div>
+            <button class="btn btn--block" id="toBook">Записатися з цим списком</button>
+            <small>Запчастини — за погодженням, можна свої.</small>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section track" id="track">
+      <div class="container track__inner">
+        <div>
+          <p class="kicker">02 / Статус ремонту</p>
+          <h2>Де зараз ваше авто?</h2>
+          <p class="track__text">Введіть номер замовлення з SMS. Для демо спробуйте <button class="code" data-demo="ПС-1042">ПС-1042</button> або <button class="code" data-demo="ПС-2077">ПС-2077</button>.</p>
+          <form class="track__form" id="trackForm">
+            <input id="orderNo" placeholder="ПС-0000" aria-label="Номер замовлення" autocomplete="off">
+            <button class="btn" type="submit">Перевірити</button>
+          </form>
+        </div>
+        <div class="status" id="status" aria-live="polite">
+          <p class="status__empty">Тут з'явиться статус вашого замовлення.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="book">
+      <div class="container book">
+        <div>
+          <p class="kicker">03 / Запис</p>
+          <h2>Запишіться на зручний час</h2>
+          <div class="book__summary" id="bookSummary"></div>
+        </div>
+        <form class="form" id="bookForm" novalidate>
+          <div class="form__row">
+            <label>Дата<input type="date" name="date"></label>
+            <label>Час<select name="time"><option value="">--:--</option><option>08:00</option><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option><option>18:00</option></select></label>
+          </div>
+          <label>Ім'я<input name="name" autocomplete="name"></label>
+          <label>Телефон<input name="phone" type="tel" placeholder="+380" autocomplete="tel"></label>
+          <label>Держномер (необов'язково)<input name="plate" placeholder="AA 0000 AA"></label>
+          <button class="btn btn--block" type="submit">Записатися</button>
+          <p class="form__msg" id="bookMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo"><span class="logo__flag"></span>ПІТ-СТОП</span>
+      <p>пр. Героїв Сталінграда, 1, Київ · © 2026 Піт-стоп. Демо-проєкт для портфоліо.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

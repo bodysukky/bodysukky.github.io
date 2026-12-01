@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Байт — онлайн-школа програмування</title>
+  <meta name="description" content="Онлайн-школа програмування Байт: Frontend, Python і QA з нуля до першої роботи. Живі заняття, ментор, практика на реальних проєктах.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo"><span>&lt;</span>байт<span>/&gt;</span></a>
+      <nav class="nav">
+        <a href="#courses" data-i18n="nav.courses">Курси</a>
+        <a href="#program" data-i18n="nav.program">Програма</a>
+        <a href="#pricing" data-i18n="nav.pricing">Ціни</a>
+        <a href="#quiz" data-i18n="nav.quiz">Підібрати курс</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Мова / Language">
+        <button data-lang="uk" class="is-active">UA</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <p class="pill"><span class="dot"></span><span data-i18n="hero.pill">Набір на зимовий потік відкрито</span></p>
+          <h1 data-i18n="hero.title">Від нуля до першого <span class="grad">коміту в продакшн</span></h1>
+          <p class="hero__lead" data-i18n="hero.lead">Живі заняття з практиками з IT-компаній, ментор на зв'язку щодня і реальні проєкти в портфоліо. 7 місяців — і ви готові до співбесіди.</p>
+          <div class="hero__actions">
+            <a href="#quiz" class="btn" data-i18n="hero.cta">Підібрати курс за 1 хвилину</a>
+            <a href="#program" class="btn btn--ghost" data-i18n="hero.cta2">Дивитися програму</a>
+          </div>
+          <div class="countdown" aria-live="off">
+            <p data-i18n="hero.start">До старту потоку 19 січня:</p>
+            <div class="countdown__grid" id="countdown">
+              <div><b data-cd="d">00</b><span data-i18n="cd.d">днів</span></div>
+              <div><b data-cd="h">00</b><span data-i18n="cd.h">годин</span></div>
+              <div><b data-cd="m">00</b><span data-i18n="cd.m">хвилин</span></div>
+              <div><b data-cd="s">00</b><span data-i18n="cd.s">секунд</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="editor" aria-hidden="true">
+          <div class="editor__bar"><i></i><i></i><i></i><span>student.js</span></div>
+          <pre class="editor__code"><code id="code"></code><span class="caret"></span></pre>
+          <div class="editor__out" id="out"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logos">
+      <div class="container logos__inner">
+        <p data-i18n="logos.title">Наші випускники працюють у</p>
+        <div class="logos__row"><span>NovaSoft</span><span>Pixelhub</span><span>DataLeaf</span><span>Kvant.io</span><span>BrightLab</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="head">
+          <p class="kicker" data-i18n="courses.kicker">// курси</p>
+          <h2 data-i18n="courses.title">Три напрямки — одна мета: робота в IT</h2>
+        </div>
+        <div class="courses">
+          <article class="course" style="--c:#8b5cf6">
+            <span class="course__icon">&lt;/&gt;</span>
+            <h3>Frontend</h3>
+            <p data-i18n="c1.text">HTML, CSS, JavaScript, React. Робите сайти й інтерфейси, які бачать мільйони.</p>
+            <ul><li data-i18n="c.months7">7 місяців</li><li data-i18n="c1.projects">5 проєктів</li></ul>
+          </article>
+          <article class="course" style="--c:#22d3ee">
+            <span class="course__icon">py</span>
+            <h3>Python</h3>
+            <p data-i18n="c2.text">Python, Django, SQL, API. Бекенд, автоматизація та основи роботи з даними.</p>
+            <ul><li data-i18n="c.months8">8 місяців</li><li data-i18n="c2.projects">4 проєкти</li></ul>
+          </article>
+          <article class="course" style="--c:#34d399">
+            <span class="course__icon">✓</span>
+            <h3>QA</h3>
+            <p data-i18n="c3.text">Ручне та автоматизоване тестування. Найшвидший вхід в IT без глибокого програмування.</p>
+            <ul><li data-i18n="c.months5">5 місяців</li><li data-i18n="c3.projects">3 проєкти</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section program" id="program">
+      <div class="container program__inner">
+        <div>
+          <p class="kicker" data-i18n="program.kicker">// програма · Frontend</p>
+          <h2 data-i18n="program.title">Що ви вивчите</h2>
+          <p class="program__note" data-i18n="program.note">Кожен модуль завершується практичним проєктом, який іде в портфоліо.</p>
+        </div>
+        <div class="modules" id="modules">
+          <details open><summary><span>01</span><b data-i18n="m1.t">Основи вебу</b><em data-i18n="m1.w">3 тижні</em></summary><p data-i18n="m1.d">HTML-семантика, CSS, Flexbox і Grid, адаптивна верстка. Проєкт: лендінг з макета Figma.</p></details>
+          <details><summary><span>02</span><b data-i18n="m2.t">JavaScript</b><em data-i18n="m2.w">6 тижнів</em></summary><p data-i18n="m2.d">Змінні, функції, масиви, DOM, події, асинхронність, fetch. Проєкт: застосунок погоди з API.</p></details>
+          <details><summary><span>03</span><b data-i18n="m3.t">Інструменти розробника</b><em data-i18n="m3.w">2 тижні</em></summary><p data-i18n="m3.d">Git і GitHub, npm, Vite, DevTools. Робота в команді через pull request.</p></details>
+          <details><summary><span>04</span><b data-i18n="m4.t">React</b><em data-i18n="m4.w">8 тижнів</em></summary><p data-i18n="m4.d">Компоненти, стан, хуки, роутинг, робота з сервером. Проєкт: інтернет-магазин.</p></details>
+          <details><summary><span>05</span><b data-i18n="m5.t">Дипломний проєкт і кар'єра</b><em data-i18n="m5.w">5 тижнів</em></summary><p data-i18n="m5.d">Командний проєкт, резюме, LinkedIn, тестові співбесіди з HR і техлідом.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="head head--center">
+          <p class="kicker" data-i18n="pricing.kicker">// ціни</p>
+          <h2 data-i18n="pricing.title">Оберіть формат навчання</h2>
+        </div>
+        <div class="plans">
+          <article class="plan">
+            <h3 data-i18n="p1.t">Самостійно</h3>
+            <p class="plan__price"><b>2 900</b> ₴<span data-i18n="p.month">/ міс</span></p>
+            <ul><li data-i18n="p1.f1">Записи всіх занять</li><li data-i18n="p1.f2">Домашні завдання з автоперевіркою</li><li data-i18n="p1.f3">Спільнота студентів</li></ul>
+            <a href="#quiz" class="btn btn--ghost btn--block" data-i18n="p.choose">Обрати</a>
+          </article>
+          <article class="plan plan--hot">
+            <span class="plan__badge" data-i18n="p2.badge">Найпопулярніший</span>
+            <h3 data-i18n="p2.t">З ментором</h3>
+            <p class="plan__price"><b>4 900</b> ₴<span data-i18n="p.month">/ міс</span></p>
+            <ul><li data-i18n="p2.f1">Усе з тарифу «Самостійно»</li><li data-i18n="p2.f2">Живі заняття двічі на тиждень</li><li data-i18n="p2.f3">Код-рев'ю від ментора</li><li data-i18n="p2.f4">Відповідь у чаті до 2 годин</li></ul>
+            <a href="#quiz" class="btn btn--block" data-i18n="p.choose">Обрати</a>
+          </article>
+          <article class="plan">
+            <h3 data-i18n="p3.t">Працевлаштування</h3>
+            <p class="plan__price"><b>6 900</b> ₴<span data-i18n="p.month">/ міс</span></p>
+            <ul><li data-i18n="p3.f1">Усе з тарифу «З ментором»</li><li data-i18n="p3.f2">Кар'єрний консультант</li><li data-i18n="p3.f3">Повернення коштів, якщо не знайдете роботу за 6 місяців</li></ul>
+            <a href="#quiz" class="btn btn--ghost btn--block" data-i18n="p.choose">Обрати</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="container">
+        <div class="quiz">
+          <p class="kicker" data-i18n="quiz.kicker">// тест · 3 питання</p>
+          <h2 data-i18n="quiz.title">Який курс підходить саме вам?</h2>
+          <div class="quiz__progress"><span id="quizBar"></span></div>
+          <div id="quizBody"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo"><span>&lt;</span>байт<span>/&gt;</span></span>
+      <p data-i18n="footer">© 2026 Байт. Демо-проєкт для портфоліо.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

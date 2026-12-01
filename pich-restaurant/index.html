@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Піч — українська кухня з дров'яної печі · Полтава</title>
+  <meta name="description" content="Ресторан Піч: сучасна українська кухня з дров'яної печі. Доставка по Полтаві за 45 хвилин, замовлення онлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Піч<span>•</span></a>
+      <nav class="nav">
+        <a href="#menu">Меню</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#visit">Ресторан</a>
+      </nav>
+      <a href="tel:+380000000000" class="phone">Замовити: +38 (000) 000-00-00</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <p class="hero__badge">🔥 Доставка по Полтаві за 45 хвилин</p>
+          <h1>Борщ, вареники і хліб — <em>просто з печі</em></h1>
+          <p class="hero__lead">Готуємо на дровах із фермерських продуктів Полтавщини. Привеземо гарячим, ще й з пампушками в подарунок до першого замовлення.</p>
+          <a href="#menu" class="btn">Обрати страви</a>
+        </div>
+        <div class="hero__oven" aria-hidden="true">
+          <div class="oven">
+            <div class="oven__arch"><div class="fire"><i></i><i></i><i></i></div></div>
+            <div class="oven__plate">🥟</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <h2 class="menu__title">Меню</h2>
+        <nav class="cats" id="cats" aria-label="Розділи меню"></nav>
+        <div id="menuList"></div>
+      </div>
+    </section>
+
+    <section class="section delivery" id="delivery">
+      <div class="container">
+        <h2>Доставка</h2>
+        <div class="zones">
+          <div class="zone"><b>Центр</b><span>45 хв · 50 ₴</span></div>
+          <div class="zone"><b>Подільський р-н</b><span>60 хв · 80 ₴</span></div>
+          <div class="zone"><b>Київський р-н</b><span>60 хв · 90 ₴</span></div>
+          <div class="zone"><b>Шевченківський р-н</b><span>50 хв · 70 ₴</span></div>
+        </div>
+        <p class="delivery__note">Безкоштовно від 900 ₴ · Мінімальне замовлення 350 ₴ · Щодня 10:00–22:00</p>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit">
+      <div class="container visit__inner">
+        <div>
+          <h2>Чекаємо в гості</h2>
+          <p>вул. Соборності, 23, Полтава<br>Щодня 10:00–23:00</p>
+        </div>
+        <div class="visit__quote">
+          <p>«Тут борщ, як у бабусі, тільки бабуся не вміє так подавати»</p>
+          <span>— відгук на Google Maps, ★★★★★</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">Піч<span>•</span></span>
+      <p>© 2026 Піч. Демо-проєкт для портфоліо — замовлення не обробляються.</p>
+    </div>
+  </footer>
+
+  <!-- Floating cart bar -->
+  <button class="cartbar" id="cartbar" hidden>
+    <span class="cartbar__count" id="barCount">0</span>
+    <span>Кошик</span>
+    <b id="barTotal">0 ₴</b>
+  </button>
+
+  <!-- Order panel -->
+  <div class="overlay" id="order" hidden>
+    <aside class="panel" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+      <div class="panel__head">
+        <h3 id="orderTitle">Ваше замовлення</h3>
+        <button class="close" data-close aria-label="Закрити">×</button>
+      </div>
+      <div class="panel__body">
+        <ul class="lines" id="lines"></ul>
+
+        <label class="field">Район доставки
+          <select id="zone">
+            <option value="50|45">Центр — 50 ₴, ~45 хв</option>
+            <option value="80|60">Подільський — 80 ₴, ~60 хв</option>
+            <option value="90|60">Київський — 90 ₴, ~60 хв</option>
+            <option value="70|50">Шевченківський — 70 ₴, ~50 хв</option>
+            <option value="0|20">Самовивіз — 0 ₴, ~20 хв</option>
+          </select>
+        </label>
+
+        <div class="promo">
+          <input id="promo" placeholder="Промокод" aria-label="Промокод">
+          <button class="btn btn--small btn--outline" id="promoApply">Застосувати</button>
+        </div>
+        <p class="promo__msg" id="promoMsg">Спробуйте код <b>ПІЧ10</b></p>
+
+        <div class="free" id="free"><p id="freeText"></p><div class="free__bar"><span id="freeBar"></span></div></div>
+
+        <dl class="sum">
+          <div><dt>Страви</dt><dd id="sDishes">0 ₴</dd></div>
+          <div id="discountRow" hidden><dt>Знижка 10%</dt><dd id="sDiscount">0 ₴</dd></div>
+          <div><dt>Доставка</dt><dd id="sDelivery">0 ₴</dd></div>
+          <div class="sum__total"><dt>Разом</dt><dd id="sTotal">0 ₴</dd></div>
+        </dl>
+        <p class="eta" id="eta"></p>
+
+        <form class="contacts" id="orderForm" novalidate>
+          <input name="phone" type="tel" placeholder="Телефон для кур'єра" aria-label="Телефон">
+          <input name="address" placeholder="Вулиця, будинок, квартира" aria-label="Адреса">
+          <button class="btn btn--block" id="placeOrder" type="submit">Замовити</button>
+          <p class="order__msg" id="orderMsg" role="status"></p>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бритва — барбершоп у Харкові</title>
+  <meta name="description" content="Барбершоп Бритва: чоловічі стрижки, гоління небезпечною бритвою, догляд за бородою. Онлайн-запис до майстра.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo"><span class="logo__pole" aria-hidden="true"></span>БРИТВА</a>
+      <nav class="nav" id="nav">
+        <a href="#services">Послуги</a>
+        <a href="#masters">Майстри</a>
+        <a href="#result">Результат</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <a href="#booking" class="btn btn--small">Записатися</a>
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="kicker">Барбершоп · Харків · з 2017</p>
+          <h1>Стрижка,<br>після якої<br><span>хочеться жити</span></h1>
+          <p class="hero__lead">Класичні та сучасні чоловічі стрижки, гоління небезпечною бритвою та гарячий рушник. Кава або віскі — за рахунок закладу.</p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn">Записатися онлайн</a>
+            <a href="#services" class="btn btn--ghost">Ціни</a>
+          </div>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="frame">
+            <div class="pole"><div class="pole__stripes"></div></div>
+            <svg class="scissors" viewBox="0 0 120 120">
+              <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round">
+                <circle cx="30" cy="88" r="16"/><circle cx="62" cy="96" r="16"/>
+                <path d="M42 76 L98 18"/><path d="M56 82 L104 30"/>
+              </g>
+            </svg>
+            <p class="frame__est">EST.<br>2017</p>
+          </div>
+        </div>
+      </div>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>Стрижка</span><span>★</span><span>Борода</span><span>★</span><span>Королівське гоління</span><span>★</span><span>Камуфляж сивини</span><span>★</span><span>Батько + син</span><span>★</span>
+          <span>Стрижка</span><span>★</span><span>Борода</span><span>★</span><span>Королівське гоління</span><span>★</span><span>Камуфляж сивини</span><span>★</span><span>Батько + син</span><span>★</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="head reveal">
+          <p class="kicker">Прайс</p>
+          <h2>Послуги</h2>
+        </div>
+        <div class="prices">
+          <div class="price reveal"><div><h3>Чоловіча стрижка</h3><p>Миття, укладка, гарячий рушник</p></div><span class="price__time">60 хв</span><b>550 ₴</b></div>
+          <div class="price reveal"><div><h3>Стрижка машинкою</h3><p>Одна насадка, окантовка</p></div><span class="price__time">30 хв</span><b>350 ₴</b></div>
+          <div class="price reveal"><div><h3>Моделювання бороди</h3><p>Форма, окантовка, олія</p></div><span class="price__time">40 хв</span><b>400 ₴</b></div>
+          <div class="price reveal"><div><h3>Королівське гоління</h3><p>Небезпечна бритва, гарячі рушники</p></div><span class="price__time">45 хв</span><b>500 ₴</b></div>
+          <div class="price price--hit reveal"><div><h3>Стрижка + борода</h3><p>Повний образ за один візит</p></div><span class="price__time">90 хв</span><b>850 ₴</b></div>
+          <div class="price reveal"><div><h3>Батько + син</h3><p>Дві стрижки, син до 12 років</p></div><span class="price__time">90 хв</span><b>800 ₴</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section masters" id="masters">
+      <div class="container">
+        <div class="head reveal">
+          <p class="kicker">Команда</p>
+          <h2>Майстри</h2>
+        </div>
+        <div class="masters__grid">
+          <article class="master reveal">
+            <div class="master__pic" style="--c:#b8894d"><span>ТК</span></div>
+            <h3>Тарас Коваленко</h3>
+            <p>Топ-барбер · класика та кроп</p>
+            <span class="master__rate">+150 ₴ до прайсу</span>
+          </article>
+          <article class="master reveal">
+            <div class="master__pic" style="--c:#7d8a6a"><span>МЛ</span></div>
+            <h3>Марк Лисенко</h3>
+            <p>Фейди, текстурні стрижки</p>
+            <span class="master__rate">Базовий прайс</span>
+          </article>
+          <article class="master reveal">
+            <div class="master__pic" style="--c:#8a5a4a"><span>ОГ</span></div>
+            <h3>Олег Гнатюк</h3>
+            <p>Борода та королівське гоління</p>
+            <span class="master__rate">Базовий прайс</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="result">
+      <div class="container result">
+        <div class="reveal">
+          <p class="kicker">До / після</p>
+          <h2>Різниця, яку видно</h2>
+          <p class="result__text">Потягніть повзунок, щоб побачити, як змінюється образ після стрижки та моделювання бороди.</p>
+        </div>
+        <div class="compare reveal" id="compare" style="--pos:50%">
+          <svg class="compare__img" viewBox="0 0 400 400" aria-label="Після: акуратна стрижка і борода">
+            <rect width="400" height="400" fill="#2c2a27"/>
+            <path d="M110 400 C120 330 150 300 200 300 C250 300 280 330 290 400Z" fill="#3a3633"/>
+            <ellipse cx="200" cy="200" rx="78" ry="98" fill="#d9a880"/>
+            <path d="M124 170 C122 110 160 86 200 86 C244 86 280 110 276 170 C268 140 250 128 200 126 C150 128 132 140 124 170Z" fill="#1f1a17"/>
+            <path d="M132 200 C134 270 166 300 200 300 C234 300 266 270 268 200 C258 240 240 250 200 252 C160 250 142 240 132 200Z" fill="#2a211c"/>
+            <path d="M176 262 Q200 272 224 262" stroke="#8a4b3a" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <circle cx="172" cy="196" r="6" fill="#1f1a17"/><circle cx="228" cy="196" r="6" fill="#1f1a17"/>
+            <path d="M158 178 L186 176 M214 176 L242 178" stroke="#1f1a17" stroke-width="6" stroke-linecap="round"/>
+            <text x="370" y="42" text-anchor="end" fill="#c8a165" font-family="Oswald" font-size="22" letter-spacing="2">ПІСЛЯ</text>
+          </svg>
+          <div class="compare__before">
+            <svg class="compare__img" viewBox="0 0 400 400" aria-label="До: неохайне волосся і борода">
+              <rect width="400" height="400" fill="#3b3833"/>
+              <path d="M110 400 C120 330 150 300 200 300 C250 300 280 330 290 400Z" fill="#4a4540"/>
+              <ellipse cx="200" cy="200" rx="78" ry="98" fill="#d9a880"/>
+              <path d="M110 210 C90 120 130 60 200 62 C270 60 316 120 292 214 C286 170 278 150 270 140 C250 150 220 132 200 140 C176 130 150 150 130 140 C122 160 116 180 110 210Z" fill="#4a382c"/>
+              <path d="M126 200 C110 300 160 350 200 352 C240 350 292 300 274 200 C262 250 240 262 200 264 C160 262 138 250 126 200Z" fill="#4a382c"/>
+              <circle cx="172" cy="196" r="6" fill="#1f1a17"/><circle cx="228" cy="196" r="6" fill="#1f1a17"/>
+              <path d="M156 176 L188 180 M212 180 L244 176" stroke="#3a2c22" stroke-width="7" stroke-linecap="round"/>
+              <text x="30" y="42" fill="#e9e1d4" font-family="Oswald" font-size="22" letter-spacing="2">ДО</text>
+            </svg>
+          </div>
+          <div class="compare__handle" aria-hidden="true"><span>⟷</span></div>
+          <input type="range" min="0" max="100" value="50" id="compareRange" aria-label="Порівняти до і після">
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking">
+      <div class="container booking__inner">
+        <div class="reveal">
+          <p class="kicker">Онлайн-запис</p>
+          <h2>Займіть крісло</h2>
+          <p class="booking__text">Заявка одразу надходить адміністратору в Telegram. Підтвердимо запис протягом 10 хвилин.</p>
+          <ul class="booking__perks">
+            <li>Нагадаємо про візит за 2 години</li>
+            <li>Перенести можна безкоштовно</li>
+            <li>Перший візит — мінус 10%</li>
+          </ul>
+        </div>
+        <form class="form reveal" id="bookingForm" novalidate>
+          <label>Послуга
+            <select name="service" required>
+              <option value="">Оберіть послугу</option>
+              <option>Чоловіча стрижка — 550 ₴</option>
+              <option>Стрижка машинкою — 350 ₴</option>
+              <option>Моделювання бороди — 400 ₴</option>
+              <option>Королівське гоління — 500 ₴</option>
+              <option>Стрижка + борода — 850 ₴</option>
+              <option>Батько + син — 800 ₴</option>
+            </select>
+          </label>
+          <label>Майстер
+            <select name="master">
+              <option>Будь-який вільний</option>
+              <option>Тарас Коваленко</option>
+              <option>Марк Лисенко</option>
+              <option>Олег Гнатюк</option>
+            </select>
+          </label>
+          <div class="form__row">
+            <label>Дата<input type="date" name="date" required></label>
+            <label>Час
+              <select name="time" required>
+                <option value="">--:--</option>
+                <option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option>
+                <option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option>
+                <option>18:00</option><option>19:00</option><option>20:00</option>
+              </select>
+            </label>
+          </div>
+          <label>Ім'я<input type="text" name="name" required placeholder="Як до вас звертатись"></label>
+          <label>Телефон<input type="tel" name="phone" required placeholder="+380"></label>
+          <button type="submit" class="btn btn--block">Надіслати заявку</button>
+          <p class="form__msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts">
+      <div class="container contacts__grid">
+        <div class="reveal">
+          <p class="kicker">Контакти</p>
+          <h2>Заходьте</h2>
+        </div>
+        <dl class="contacts__list reveal">
+          <div><dt>Адреса</dt><dd>вул. Сумська, 33, Харків</dd></div>
+          <div><dt>Щодня</dt><dd>10:00 — 21:00</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+380000000000">+38 (000) 000-00-00</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="#">@britva.demo</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">БРИТВА</span>
+      <p>© 2026 Бритва. Демо-проєкт для портфоліо.</p>
+    </div>
+  </footer>
+
+  <!-- Telegram preview (demo mode) -->
+  <div class="modal" id="tgModal" hidden>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="tgTitle">
+      <button class="modal__close" id="tgClose" aria-label="Закрити">×</button>
+      <p class="modal__badge">Демо-режим</p>
+      <h3 id="tgTitle">Так заявка прийде в Telegram</h3>
+      <div class="tg">
+        <div class="tg__head"><span class="tg__ava">Б</span><div><b>Бритва · Записи</b><small>бот</small></div></div>
+        <div class="tg__msg" id="tgMsg"></div>
+      </div>
+      <p class="modal__note">На реальному сайті повідомлення надсилається адміністратору автоматично.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

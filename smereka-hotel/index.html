@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Смерека — еко-готель у Карпатах · Яремче</title>
+  <meta name="description" content="Еко-готель Смерека в Яремчі: дерев'яні шале з видом на гори, чани, сніданки з місцевих продуктів. Онлайн-бронювання з розрахунком вартості.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Commissioner:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Смерека</a>
+      <nav class="nav">
+        <a href="#rooms">Номери</a>
+        <a href="#booking">Бронювання</a>
+        <a href="#rest">Відпочинок</a>
+      </nav>
+      <a href="#booking" class="btn btn--small">Забронювати</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <svg class="hero__mountains" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c99b"/><stop offset=".55" stop-color="#e9b7a0"/><stop offset="1" stop-color="#b9c2c6"/></linearGradient>
+        </defs>
+        <rect width="1440" height="800" fill="url(#sky)"/>
+        <circle cx="1050" cy="300" r="80" fill="#fbe3c2" opacity=".9"/>
+        <g data-depth=".1"><path d="M0 470 L180 330 L320 420 L520 260 L720 410 L900 300 L1100 420 L1260 320 L1440 420 V800 H0Z" fill="#8f9fa6"/>
+          <path d="M520 260 L560 290 L540 300 L500 285Z M1260 320 L1290 340 L1240 345Z" fill="#f4f1ec"/></g>
+        <g data-depth=".25"><path d="M0 560 L240 440 L420 520 L640 420 L860 530 L1080 450 L1280 540 L1440 480 V800 H0Z" fill="#5d7464"/></g>
+        <g data-depth=".45" fill="#2f4a3a" id="trees"></g>
+        <g data-depth=".6"><path d="M0 700 Q360 640 720 690 T1440 670 V800 H0Z" fill="#23372b"/></g>
+      </svg>
+      <div class="container hero__content">
+        <p class="eyebrow">Яремче · 650 м над рівнем моря</p>
+        <h1>Прокидатися<br><em>в хмарах</em></h1>
+        <p class="hero__lead">Шість дерев'яних шале серед смерек, гарячі чани під зорями та сніданки з гуцульської сироварні.</p>
+      </div>
+    </section>
+
+    <section class="section" id="rooms">
+      <div class="container">
+        <div class="head">
+          <p class="eyebrow eyebrow--dark">Номери</p>
+          <h2>Оберіть свій куточок у горах</h2>
+        </div>
+        <div class="rooms" id="roomCards"></div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking">
+      <div class="container booking__inner">
+        <div class="booking__cal">
+          <div class="cal-head">
+            <h2>Дати поїздки</h2>
+            <div class="cal-nav">
+              <button id="prevMonth" aria-label="Попередній місяць">←</button>
+              <button id="nextMonth" aria-label="Наступний місяць">→</button>
+            </div>
+          </div>
+          <div class="calendars" id="calendars"></div>
+          <div class="cal-legend">
+            <span><i class="lg-sel"></i>Ваші дати</span>
+            <span><i class="lg-busy"></i>Зайнято</span>
+            <span><i class="lg-we"></i>Пт–Сб +20%</span>
+          </div>
+        </div>
+
+        <aside class="summary">
+          <label>Номер
+            <select id="roomSelect"></select>
+          </label>
+          <div class="guests">
+            <span>Гості</span>
+            <div class="stepper"><button id="gMinus" aria-label="Менше гостей">−</button><b id="guests">2</b><button id="gPlus" aria-label="Більше гостей">+</button></div>
+          </div>
+          <div class="dates">
+            <div><small>Заїзд</small><b id="inDate">—</b></div>
+            <div><small>Виїзд</small><b id="outDate">—</b></div>
+          </div>
+          <label class="addon"><input type="checkbox" id="chan"> Вечір у чані <em>+1 500 ₴</em></label>
+          <label class="addon"><input type="checkbox" id="transfer"> Трансфер з Івано-Франківська <em>+900 ₴</em></label>
+          <div class="breakdown" id="breakdown"><p class="muted">Оберіть дати заїзду та виїзду в календарі.</p></div>
+          <button class="btn btn--block" id="bookBtn" disabled>Забронювати</button>
+          <p class="summary__msg" id="bookMsg" role="status"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section rest" id="rest">
+      <div class="container rest__grid">
+        <div class="rest__item"><span>♨</span><h3>Чани на дровах</h3><p>Трави, мінеральна вода й вид на Говерлу.</p></div>
+        <div class="rest__item"><span>🧀</span><h3>Сніданки</h3><p>Бринза, банош і мед від сусідів-гуцулів.</p></div>
+        <div class="rest__item"><span>🥾</span><h3>Маршрути</h3><p>Водоспад Пробій — 15 хвилин пішки, Маковиця — 3 години.</p></div>
+        <div class="rest__item"><span>🐾</span><h3>З тваринами</h3><p>Собаки вітаються, миски й лежак уже в шале.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">Смерека</span>
+      <p>Яремче, вул. Свободи, 1 · © 2026 Смерека. Демо-проєкт для портфоліо.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

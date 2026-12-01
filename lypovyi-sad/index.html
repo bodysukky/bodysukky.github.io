@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЖК «Липовий сад» — квартири бізнес-класу у Львові</title>
+  <meta name="description" content="Житловий комплекс Липовий сад: квартири від 38 до 92 м² у тихому центрі Львова. Інтерактивний вибір квартири на плані поверху.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prata&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Липовий сад<small>житловий комплекс</small></a>
+      <nav class="nav">
+        <a href="#about">Про комплекс</a>
+        <a href="#choose">Квартири</a>
+        <a href="#location">Локація</a>
+      </nav>
+      <a href="#choose" class="btn btn--small">Обрати квартиру</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__sky" aria-hidden="true">
+        <svg viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d6cc"/><stop offset="1" stop-color="#efe9df"/></linearGradient>
+          </defs>
+          <rect width="1440" height="560" fill="url(#sky)"/>
+          <circle cx="1330" cy="110" r="60" fill="#f4dcb0" opacity=".8"/>
+          <g fill="#a9b9ab"><rect x="80" y="330" width="120" height="230"/><rect x="560" y="300" width="140" height="260"/></g>
+          <g fill="#1f3b33">
+            <rect x="820" y="120" width="400" height="440"/>
+            <rect x="700" y="240" width="140" height="320"/>
+            <rect x="1200" y="200" width="160" height="360"/>
+          </g>
+          <g fill="#e9d8b4" opacity=".9" id="heroWindows"></g>
+          <g fill="#4f6f5a">
+            <ellipse cx="300" cy="520" rx="110" ry="80"/><ellipse cx="200" cy="540" rx="90" ry="60"/>
+            <ellipse cx="1150" cy="530" rx="120" ry="70"/><ellipse cx="1290" cy="545" rx="90" ry="50"/>
+          </g>
+        </svg>
+      </div>
+      <div class="container hero__content">
+        <p class="eyebrow">Львів · вул. Липова Алея · здача IV кв. 2027</p>
+        <h1>Тихий центр.<br>Ваш сад на 12 поверхів.</h1>
+        <div class="hero__facts">
+          <div><b>від 38 м²</b><span>площі квартир</span></div>
+          <div><b>від 45 600 ₴</b><span>за м²</span></div>
+          <div><b>0,8 га</b><span>закритого двору</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div>
+          <p class="eyebrow">Про комплекс</p>
+          <h2>Будинок, у якому не хочеться зачиняти вікна</h2>
+        </div>
+        <div class="features">
+          <div class="feature"><b>01</b><h3>Двір без машин</h3><p>Паркінг під землею, у дворі — липи, дитячий майданчик і зони для відпочинку.</p></div>
+          <div class="feature"><b>02</b><h3>Стелі 3 метри</h3><p>Панорамні вікна від підлоги та французькі балкони на кожному поверсі.</p></div>
+          <div class="feature"><b>03</b><h3>Автономне опалення</h3><p>Власна котельня та резервне живлення ліфтів і насосів.</p></div>
+          <div class="feature"><b>04</b><h3>Укриття</h3><p>Обладнане укриття в підземному паркінгу на всіх мешканців.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section choose" id="choose">
+      <div class="container">
+        <div class="choose__head">
+          <div>
+            <p class="eyebrow">Вибір квартири</p>
+            <h2>Оберіть поверх на фасаді</h2>
+          </div>
+          <div class="room-filter" id="roomFilter" role="group" aria-label="Кількість кімнат">
+            <button class="is-active" data-rooms="0">Усі</button>
+            <button data-rooms="1">1к</button>
+            <button data-rooms="2">2к</button>
+            <button data-rooms="3">3к</button>
+          </div>
+        </div>
+
+        <div class="picker">
+          <div class="facade">
+            <svg viewBox="0 0 220 520" id="facade" role="listbox" aria-label="Поверхи"></svg>
+            <div class="facade__nav">
+              <button id="floorDown" aria-label="Поверх нижче">↓</button>
+              <span>Поверх <b id="floorNum">7</b></span>
+              <button id="floorUp" aria-label="Поверх вище">↑</button>
+            </div>
+          </div>
+
+          <div class="plan">
+            <svg viewBox="0 0 600 400" id="plan" aria-label="План поверху"></svg>
+            <div class="legend">
+              <span><i class="free"></i>Вільна</span>
+              <span><i class="reserved"></i>Бронь</span>
+              <span><i class="sold"></i>Продана</span>
+            </div>
+          </div>
+
+          <aside class="flat" id="flat">
+            <p class="flat__hint">Натисніть на квартиру на плані, щоб побачити деталі.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location" id="location">
+      <div class="container location__grid">
+        <div>
+          <p class="eyebrow">Локація</p>
+          <h2>Усе важливе — пішки</h2>
+          <ul class="distances">
+            <li><span>Площа Ринок</span><b>12 хв</b></li>
+            <li><span>Стрийський парк</span><b>6 хв</b></li>
+            <li><span>Школа та садочок</span><b>4 хв</b></li>
+            <li><span>Супермаркет</span><b>2 хв</b></li>
+          </ul>
+        </div>
+        <div class="map" aria-hidden="true">
+          <svg viewBox="0 0 400 320">
+            <rect width="400" height="320" fill="#e6dfd2"/>
+            <g stroke="#fff" stroke-width="14" fill="none"><path d="M0 90 H400"/><path d="M0 230 H400"/><path d="M120 0 V320"/><path d="M290 0 V320"/></g>
+            <g stroke="#fff" stroke-width="5" fill="none"><path d="M0 160 H400"/><path d="M210 0 V320"/></g>
+            <rect x="300" y="240" width="100" height="80" fill="#b9c9b5"/>
+            <circle cx="210" cy="160" r="40" fill="#1f3b33" opacity=".12" class="pulse"/>
+            <circle cx="210" cy="160" r="12" fill="#1f3b33"/>
+            <text x="228" y="150" font-family="Nunito Sans" font-size="14" font-weight="700" fill="#1f3b33">Липовий сад</text>
+            <text x="318" y="285" font-family="Nunito Sans" font-size="12" fill="#3d5a4b">Парк</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">Липовий сад</span>
+      <p>Відділ продажу: щодня 9:00–20:00 · © 2026. Демо-проєкт для портфоліо.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <form class="modal__box" id="viewForm" novalidate>
+      <button type="button" class="modal__close" id="modalClose" aria-label="Закрити">×</button>
+      <h3>Запис на перегляд</h3>
+      <p id="modalFlat"></p>
+      <input name="name" placeholder="Ім'я" aria-label="Ім'я">
+      <input name="phone" type="tel" placeholder="+380" aria-label="Телефон">
+      <button class="btn btn--block" type="submit">Надіслати</button>
+      <p class="modal__msg" id="modalMsg" role="status"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
